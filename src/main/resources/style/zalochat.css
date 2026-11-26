@@ -1,0 +1,543 @@
+/* Giao diện tổng thể ZaloChat JavaFX */
+.root {
+    -fx-font-family: "Segoe UI", "Segoe UI Emoji", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #FFFFFF;
+}
+
+/* ==================== MÀN HÌNH ĐĂNG NHẬP ==================== */
+.login-left-pane {
+    -fx-background-color: linear-gradient(to bottom right, #1663F2, #0A3AA8);
+}
+
+.login-pill-badge {
+    -fx-background-color: rgba(255, 255, 255, 0.16);
+    -fx-background-radius: 20px;
+    -fx-border-color: rgba(255, 255, 255, 0.25);
+    -fx-border-radius: 20px;
+    -fx-padding: 5 14 5 14;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.login-glass-card {
+    -fx-background-color: rgba(255, 255, 255, 0.13);
+    -fx-background-radius: 18px;
+    -fx-border-color: rgba(255, 255, 255, 0.28);
+    -fx-border-radius: 18px;
+    -fx-padding: 16px;
+}
+
+.login-preview-bubble {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14px;
+    -fx-padding: 10 14 10 14;
+    -fx-effect: dropshadow(gaussian, rgba(10, 25, 60, 0.14), 10, 0, 0, 3);
+}
+
+.tab-pill-container {
+    -fx-background-color: #F1F5F9;
+    -fx-background-radius: 12px;
+    -fx-padding: 4px;
+}
+
+.tab-pill-btn {
+    -fx-background-color: transparent;
+    -fx-background-radius: 9px;
+    -fx-text-fill: #64748B;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-alignment: center;
+    -fx-padding: 8 16 8 16;
+}
+
+.tab-pill-btn-active {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 9px;
+    -fx-text-fill: #0B6DF7;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-alignment: center;
+    -fx-padding: 8 16 8 16;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.08), 6, 0, 0, 1);
+}
+
+.modern-input-box {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12px;
+    -fx-border-color: #E2E8F0;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1.2px;
+    -fx-padding: 0 12 0 12;
+}
+
+.modern-input-box:focused-within {
+    -fx-border-color: #0B6DF7;
+    -fx-effect: dropshadow(gaussian, rgba(11, 109, 247, 0.16), 8, 0, 0, 0);
+}
+
+.modern-text-field {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 9 6 9 6;
+    -fx-font-family: "Segoe UI", "Segoe UI Emoji", sans-serif;
+    -fx-font-size: 13.5px;
+    -fx-text-fill: #0F172A;
+    -fx-prompt-text-fill: #94A3B8;
+}
+
+.primary-btn {
+    -fx-background-color: #0B6DF7;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-alignment: center;
+    -fx-padding: 11 18 11 18;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #095AD4;
+}
+
+.primary-btn:disabled {
+    -fx-background-color: #93C5FD;
+}
+
+.teal-btn {
+    -fx-background-color: #0F766E;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-alignment: center;
+    -fx-padding: 10 18 10 18;
+}
+
+.teal-btn:hover {
+    -fx-background-color: #0D635C;
+}
+
+/* ==================== GIAO DIỆN CHÍNH 3 CỘT ==================== */
+.nav-rail {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent #E8EDF3 transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+
+.nav-icon-btn {
+    -fx-background-color: transparent;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-padding: 10px;
+}
+
+.nav-icon-btn:hover {
+    -fx-background-color: #F3F6FA;
+}
+
+.nav-icon-btn-active {
+    -fx-background-color: #EDF4FF;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-padding: 10px;
+}
+
+.sidebar-pane {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent #E8EDF3 transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+
+.search-box {
+    -fx-background-color: #F3F5F8;
+    -fx-background-radius: 12px;
+    -fx-padding: 2 12 2 12;
+}
+
+.search-field {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 7 6 7 6;
+    -fx-font-family: "Segoe UI", "Segoe UI Emoji", sans-serif;
+    -fx-font-size: 13px;
+    -fx-text-fill: #0F172A;
+    -fx-prompt-text-fill: #94A3B8;
+}
+
+.filter-pill {
+    -fx-background-color: transparent;
+    -fx-background-radius: 14px;
+    -fx-text-fill: #64748B;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-alignment: center;
+    -fx-padding: 5 12 5 12;
+}
+
+.filter-pill:hover {
+    -fx-background-color: #F3F5F8;
+}
+
+.filter-pill-active {
+    -fx-background-color: #EDF4FF;
+    -fx-background-radius: 14px;
+    -fx-text-fill: #0B6DF7;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-alignment: center;
+    -fx-padding: 5 12 5 12;
+}
+
+.plus-icon-btn {
+    -fx-background-color: #EDF4FF;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+    -fx-padding: 8px;
+}
+
+.plus-icon-btn:hover {
+    -fx-background-color: #DCE9FF;
+}
+
+.contact-menu-btn {
+    -fx-background-color: transparent;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #0F172A;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-alignment: center-left;
+    -fx-padding: 11 14 11 14;
+}
+
+.contact-menu-btn:hover {
+    -fx-background-color: #F3F6FA;
+}
+
+.contact-menu-btn-active {
+    -fx-background-color: #EDF4FF;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #0B6DF7;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-alignment: center-left;
+    -fx-padding: 11 14 11 14;
+}
+
+.contact-section-letter {
+    -fx-text-fill: #0B6DF7;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 10 4 4 4;
+}
+
+.contact-row {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14px;
+    -fx-border-color: #E8EDF3;
+    -fx-border-radius: 14px;
+    -fx-padding: 10 14 10 14;
+}
+
+.contact-row:hover {
+    -fx-background-color: #F8FAFC;
+    -fx-border-color: #CBDFFB;
+}
+
+/* ListView bỏ highlight xanh mặc định của JavaFX */
+.conversation-list {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 0 8 0 8;
+}
+
+.conversation-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 2 0 2 0;
+}
+
+.conversation-cell-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14px;
+    -fx-padding: 9 10 9 10;
+    -fx-cursor: hand;
+}
+
+.conversation-cell-card:hover {
+    -fx-background-color: #F6F9FC;
+}
+
+.conversation-cell-card-selected {
+    -fx-background-color: #EDF4FF;
+    -fx-background-radius: 14px;
+    -fx-padding: 9 10 9 10;
+    -fx-cursor: hand;
+}
+
+.unread-badge {
+    -fx-background-color: #0B6DF7;
+    -fx-background-radius: 999px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-min-width: 20px;
+    -fx-min-height: 20px;
+    -fx-alignment: center;
+    -fx-padding: 0 5 0 5;
+}
+
+/* ==================== KHUNG CHAT & SIDEBAR PHẢI ==================== */
+.chat-header {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent #E8EDF3 transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 12 20 12 20;
+}
+
+.header-icon-btn {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+    -fx-padding: 7px;
+}
+
+.header-icon-btn:hover {
+    -fx-background-color: #F1F5F9;
+}
+
+.header-icon-btn-active {
+    -fx-background-color: #EDF4FF;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+    -fx-padding: 7px;
+}
+
+.chat-scroll {
+    -fx-background-color: #F5F7FB;
+    -fx-background: #F5F7FB;
+    -fx-border-width: 0;
+}
+
+.chat-scroll > .viewport {
+    -fx-background-color: #F5F7FB;
+}
+
+.day-pill {
+    -fx-background-color: #E8EEF5;
+    -fx-background-radius: 14px;
+    -fx-padding: 4 14 4 14;
+    -fx-text-fill: #64748B;
+    -fx-font-size: 11px;
+}
+
+.bubble-mine {
+    -fx-background-color: #0B6DF7;
+    -fx-background-radius: 18 18 4 18;
+    -fx-padding: 10 14 10 14;
+    -fx-effect: dropshadow(gaussian, rgba(11, 109, 247, 0.18), 8, 0, 0, 2);
+}
+
+.bubble-other {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18 18 18 4;
+    -fx-border-color: #E6ECF4;
+    -fx-border-radius: 18 18 18 4;
+    -fx-padding: 10 14 10 14;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.06), 8, 0, 0, 2);
+}
+
+.media-card {
+    -fx-background-color: #F8FAFC;
+    -fx-background-radius: 12px;
+    -fx-border-color: #DCE4EE;
+    -fx-border-radius: 12px;
+    -fx-padding: 9 11 9 11;
+}
+
+.video-preview-box {
+    -fx-background-color: #1E293B;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+}
+
+.composer-area {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E8EDF3 transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 8 20 14 20;
+}
+
+.toolbar-btn {
+    -fx-background-color: transparent;
+    -fx-background-radius: 9px;
+    -fx-text-fill: #64748B;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-padding: 5 10 5 10;
+}
+
+.toolbar-btn:hover {
+    -fx-background-color: #F1F5F9;
+    -fx-text-fill: #0F172A;
+}
+
+.toolbar-btn-recording {
+    -fx-background-color: #FEE2E2;
+    -fx-background-radius: 9px;
+    -fx-text-fill: #DC2626;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-padding: 5 10 5 10;
+}
+
+.composer-input-pill {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 16px;
+    -fx-border-color: #DCE4EE;
+    -fx-border-radius: 16px;
+    -fx-border-width: 1.2px;
+    -fx-padding: 4 6 4 14;
+}
+
+.composer-input-pill:focused-within {
+    -fx-border-color: #0B6DF7;
+}
+
+.send-circle-btn {
+    -fx-background-color: #0B6DF7;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-padding: 8 12 8 12;
+}
+
+.send-circle-btn:hover {
+    -fx-background-color: #095AD4;
+}
+
+.send-circle-btn:disabled {
+    -fx-background-color: #CBD5E1;
+}
+
+/* Thanh thông tin hội thoại trượt từ phải */
+.info-drawer {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent transparent #E8EDF3;
+    -fx-border-width: 0 0 0 1;
+}
+
+.info-section-card {
+    -fx-background-color: #F8FAFC;
+    -fx-background-radius: 12px;
+    -fx-border-color: #E8EDF3;
+    -fx-border-radius: 12px;
+    -fx-padding: 12px;
+}
+
+.info-action-btn {
+    -fx-background-color: #F1F5F9;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #0F172A;
+    -fx-font-weight: bold;
+    -fx-font-size: 12.5px;
+    -fx-cursor: hand;
+    -fx-padding: 9 12 9 12;
+    -fx-alignment: center;
+}
+
+.info-action-btn:hover {
+    -fx-background-color: #E2E8F0;
+}
+
+.info-danger-btn {
+    -fx-background-color: #FEF2F2;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #DC2626;
+    -fx-font-weight: bold;
+    -fx-font-size: 12.5px;
+    -fx-cursor: hand;
+    -fx-padding: 9 12 9 12;
+    -fx-alignment: center;
+}
+
+.info-danger-btn:hover {
+    -fx-background-color: #FEE2E2;
+}
+
+/* ==================== SERVER GUI ==================== */
+.server-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14px;
+    -fx-border-color: #E8EDF3;
+    -fx-border-radius: 14px;
+    -fx-padding: 14 16 14 16;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.04), 8, 0, 0, 2);
+}
+
+.server-log-area {
+    -fx-control-inner-background: #0F172A;
+    -fx-background-color: #0F172A;
+    -fx-text-fill: #E2E8F0;
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 12.5px;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-border-color: #1E293B;
+}
+
+.danger-btn {
+    -fx-background-color: #EF4444;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-padding: 8 14 8 14;
+}
+
+.danger-btn:hover {
+    -fx-background-color: #DC2626;
+}
+
+.neutral-btn {
+    -fx-background-color: #F1F5F9;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #0F172A;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-padding: 8 14 8 14;
+}
+
+.neutral-btn:hover {
+    -fx-background-color: #E2E8F0;
+}
+
+/* Scrollbar mảnh hiện đại */
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 7px;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(100, 116, 139, 0.30);
+    -fx-background-radius: 999px;
+}
+
+.scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-padding: 0;
+    -fx-pref-height: 0;
+    -fx-pref-width: 0;
+}

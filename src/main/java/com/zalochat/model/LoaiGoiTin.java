@@ -1,0 +1,33 @@
+package com.zalochat.model;
+
+/**
+ * Liệt kê các loại gói tin trao đổi giữa Client và Server qua Socket.
+ */
+public enum LoaiGoiTin {
+    YEU_CAU_DANG_NHAP,
+    KET_QUA_DANG_NHAP,
+    YEU_CAU_DANG_KY,
+    KET_QUA_DANG_KY,
+    DANG_XUAT,
+    CAP_NHAT_TRANG_THAI_ONLINE,
+    GUI_TIN_NHAN_CA_NHAN,
+    NHAN_TIN_NHAN_CA_NHAN,
+    GUI_TIN_NHAN_NHOM,
+    NHAN_TIN_NHAN_NHOM,
+    TAO_NHOM_MOI,
+    CAP_NHAT_DANH_SACH_NHOM,
+    YEU_CAU_LICH_SU,
+    TRA_VE_LICH_SU,
+    DANH_DAU_DA_XEM,
+    CAP_NHAT_TRANG_THAI_TIN_NHAN,
+    CAP_NHAT_HO_SO,
+    KET_QUA_CAP_NHAT_HO_SO,
+    THONG_BAO_HE_THONG_BROADCAST,
+    YEU_CAU_THONG_BAO_HE_THONG,
+    TRA_VE_THONG_BAO_HE_THONG,
+    XOA_LICH_SU_TRO_CHUYEN,
+    KET_QUA_XOA_LICH_SU,
+    CHAN_NGUOI_DUNG,
+    CAP_NHAT_DANH_SACH_CHAN,
+    THONG_BAO_LOI
+}

@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Chạy Server (MayChuChat)",
+            "request": "launch",
+            "projectName": "ZaloChat",
+            "mainClass": "com.zalochat.server.MayChuChat",
+            "vmArgs": "-Dfile.encoding=UTF-8 --enable-native-access=ALL-UNNAMED"
+        },
+        {
+            "type": "java",
+            "name": "Chạy Client (UngDungClient)",
+            "request": "launch",
+            "projectName": "ZaloChat",
+            "mainClass": "com.zalochat.client.UngDungClient",
+            "vmArgs": "-Dfile.encoding=UTF-8 --enable-native-access=ALL-UNNAMED"
+        },
+        {
+            "type": "java",
+            "name": "Chạy Kiểm Thử Hệ Thống (KiemThuHeThong)",
+            "request": "launch",
+            "projectName": "ZaloChat",
+            "mainClass": "com.zalochat.KiemThuHeThong",
+            "vmArgs": "-Dfile.encoding=UTF-8 --enable-native-access=ALL-UNNAMED"
+        }
+    ]
+}
